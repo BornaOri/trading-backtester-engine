@@ -2,14 +2,14 @@
 
 A professional-grade backtesting framework for evaluating trading strategies on historical market data. Built with clean architecture and extensibility in mind.
 
-## 🎯 Project Overview
+##  Project Overview
 
 This backtester allows quantitative traders and developers to test trading strategies against historical data with realistic market conditions. The framework features two distinct engines:
 
 - **Basic Engine**: Perfect for strategy development and quick testing
 - **Realistic Engine**: Includes transaction costs, slippage, and volatility-based position sizing for production-ready simulations
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### 1. Installation
 
@@ -53,7 +53,7 @@ INITIAL_CAPITAL = 10000
 POSITION_SIZE = 0.5  # Use 50% of capital per trade
 ```
 
-## 📊 Available Strategies
+##  Available Strategies
 
 ### 1. Moving Average Crossover
 Buys when short-term MA crosses above long-term MA, sells on opposite crossover.
@@ -79,7 +79,7 @@ trading-backtester/
 └── tests/                 # Unit tests
 ```
 
-## 💡 Key Features
+##  Key Features
 
 - **Modular Design**: Easy to extend with new strategies or data sources
 - **Multiple Engines**: Choose between simple or realistic simulation
@@ -88,7 +88,7 @@ trading-backtester/
 - **Transaction Costs**: Optional commission and slippage modeling
 - **Risk Management**: Configurable position sizing
 
-## 📈 Understanding the Results
+##  Understanding the Results
 
 After running a backtest, you'll see:
 
@@ -98,7 +98,7 @@ After running a backtest, you'll see:
 - **Maximum Drawdown**: Largest peak-to-trough decline
 - **Trade Summary**: Number of trades and costs (realistic engine only)
 
-## 🔧 Advanced Usage
+##  Advanced Usage
 
 ### Creating Custom Strategies
 
@@ -122,7 +122,7 @@ class MyCustomStrategy(BaseStrategy):
 
 See `examples/engine_comparison.py` for a detailed comparison of how the basic and realistic engines differ in their results.
 
-## 📝 Requirements
+##  Requirements
 
 - Python 3.8+
 - pandas
@@ -130,10 +130,5 @@ See `examples/engine_comparison.py` for a detailed comparison of how the basic a
 - matplotlib
 - yfinance
 
-## 🤝 Contributing
 
-Contributions are welcome! Feel free to submit issues or pull requests.
 
-## 📄 License
-
-MIT License - feel free to use this project for your own trading research.
